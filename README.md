@@ -38,17 +38,16 @@ The Angular front end lives in a separate repository: [`kaluabiyu-wq/tms-clients
 3. [Architecture](#architecture)
 4. [Project structure](#project-structure)
 5. [Getting started](#getting-started)
-6. [Configuration](#configuration)
-7. [Database](#database)
-8. [API overview](#api-overview)
-9. [Authentication and authorization](#authentication-and-authorization)
-10. [Running with the client](#running-with-the-client)
-11. [Testing](#testing)
-12. [Deployment](#deployment)
-13. [Troubleshooting](#troubleshooting)
-14. [Related repositories](#related-repositories)
-15. [Roadmap](#roadmap)
-16. [Author](#author)
+6. [Database](#database)
+7. [API overview](#api-overview)
+8. [Authentication and authorization](#authentication-and-authorization)
+9. [Running with the client](#running-with-the-client)
+10. [Testing](#testing)
+11. [Deployment](#deployment)
+12. [Troubleshooting](#troubleshooting)
+13. [Related repositories](#related-repositories)
+14. [Roadmap](#roadmap)
+15. [Author](#author)
 
 ---
 
@@ -146,34 +145,7 @@ The console prints the local URL the API is listening on. Open `/swagger` on tha
 
 ---
 
-## Configuration
 
-Settings live in `appsettings.json` and `appsettings.Development.json`. Keep real secrets out of source control.
-
-```json
-{
-  "ConnectionStrings": {
-    "DefaultConnection": "<your-database-connection-string>"
-  },
-  "Jwt": {
-    "Key": "<long-random-secret>",
-    "Issuer": "TmsApi",
-    "Audience": "TmsClient",
-    "ExpiresInMinutes": 60
-  },
-  "Cors": {
-    "AllowedOrigins": [ "http://localhost:4200" ]
-  }
-}
-```
-
-For local development, use [user secrets](https://learn.microsoft.com/aspnet/core/security/app-secrets) or environment variables instead of committing keys:
-
-```bash
-dotnet user-secrets set "Jwt:Key" "<long-random-secret>"
-```
-
----
 
 ## Database
 
